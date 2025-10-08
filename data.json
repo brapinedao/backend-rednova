@@ -1,0 +1,108 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin@correo.com",
+      "password": "1234",
+      "name": "Administrador",
+      "image": "https://www.shutterstock.com/image-vector/blank-avatar-photo-place-holder-600nw-1095249842.jpg",
+      "rol": "admin"
+    },
+    {
+      "id": 2,
+      "username": "felipe@correo.com",
+      "password": "1234",
+      "name": "Felipe Vega",
+      "image": "https://www.shutterstock.com/image-vector/blank-avatar-photo-place-holder-600nw-1095249842.jpg",
+      "rol": "user"
+    },
+    {
+      "id": 3,
+      "username": "arivera@correo.com",
+      "password": "987654",
+      "name": "Andres Rivera",
+      "image": "https://www.shutterstock.com/image-vector/blank-avatar-photo-place-holder-600nw-1095249842.jpg",
+      "rol": "user"
+    },
+    {
+      "id": 4,
+      "username": "brian@gmail.com",
+      "password": "1234",
+      "name": "brian",
+      "rol": "admin"
+    },
+    {
+      "id": 5,
+      "username": "prueba@correo.com",
+      "password": "1234",
+      "name": "prueba",
+      "rol": "user"
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "Analista de Ciberseguridad",
+      "price": 6000000,
+      "image": "https://www.unir.net/wp-content/uploads/2022/01/confident-businessman-utiliza-computadora-de-escritorio-su-gerente-masculino-explica-tareas.jpg_s1024x1024wisk20c2l60goT0oWjPqGORfCa9bCtzBI0K0yJzF15i-wTNlmY.jpg",
+      "prop": false,
+      "description": "El servicio de Analista de Seguridad ofrece monitoreo, evaluación y mejora continua de la seguridad informática de una organización. Su objetivo es identificar vulnerabilidades, prevenir incidentes cibernéticos y garantizar la protección de la información y los sistemas críticos. Incluye análisis de riesgos, gestión de alertas, implementación de medidas de protección y respuesta ante incidentes, asegurando la confidencialidad, integridad y disponibilidad de los datos."
+    },
+    {
+      "id": 2,
+      "name": "Desarrollo de Software",
+      "price": 1000000,
+      "image": "https://www.zitelia.es/wp-content/uploads/2024/01/desarrollo-software-a-medida-scaled.jpg",
+      "prop": true,
+      "description": "El servicio de Desarrollo de Software ofrece soluciones tecnológicas personalizadas que optimizan procesos y mejoran la eficiencia de las organizaciones. Incluye el diseño, programación, prueba e implementación de aplicaciones a la medida, adaptadas a las necesidades específicas de cada cliente. El enfoque está en la calidad, la escalabilidad y la seguridad, utilizando metodologías ágiles y las mejores prácticas de la industria para garantizar resultados confiables y de alto rendimiento."
+    },
+    {
+      "id": 3,
+      "name": "Recuperación de Información",
+      "price": 400000,
+      "image": "https://compudiagnosis.com/wp-content/uploads/2018/01/herramienta-dats.jpg",
+      "prop": false,
+      "description": "El servicio de Recuperación de Información se enfoca en la restauración de datos perdidos, dañados o inaccesibles desde dispositivos de almacenamiento como discos duros, memorias USB, servidores o sistemas dañados. Utiliza herramientas y técnicas especializadas para recuperar información crítica de manera segura y confidencial. El objetivo es minimizar el impacto de la pérdida de datos y garantizar la continuidad operativa de personas y organizaciones."
+    },
+    {
+      "id": 4,
+      "name": "Reparación de computadores",
+      "price": 200000,
+      "image": "https://www.computronixco.com/wp-content/uploads/2021/09/reparacion-de-software-y-hardware-de-computadores.jpg",
+      "prop": true,
+      "description": "El servicio de Reparación de Computadores ofrece diagnóstico, mantenimiento y solución de fallas en equipos de escritorio y portátiles. Incluye la reparación de hardware, optimización del sistema operativo, eliminación de virus, recuperación de rendimiento y reemplazo de componentes defectuosos. Su objetivo es garantizar el correcto funcionamiento de los equipos y prolongar su vida útil mediante atención técnica confiable y personalizada."
+    },
+    {
+      "id": 5,
+      "name": "Soluciones en la nube",
+      "price": 5500000,
+      "image": "https://ccbosco.es/wp-content/uploads/2021/05/soluciones-cloud-zaragoza.jpg",
+      "prop": false,
+      "description": "El servicio de Soluciones en la Nube ofrece infraestructura, almacenamiento y aplicaciones accesibles desde cualquier lugar de forma segura y escalable. Permite a las organizaciones optimizar costos, mejorar la colaboración y aumentar la disponibilidad de sus sistemas. Incluye la migración a la nube, gestión de servicios cloud, copias de seguridad y soporte técnico especializado para garantizar un entorno confiable y flexible."
+    },
+    {
+      "id": 6,
+      "name": "Servicios móviles",
+      "price": 680000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1zg0WR4Y5lZ_4GFP3vdn2nC8bNn8XHCqVIg&s",
+      "prop": true,
+      "description": "El servicio de Servicios Móviles se especializa en el desarrollo y mantenimiento de aplicaciones para dispositivos Android e iOS, diseñadas para mejorar la experiencia del usuario y potenciar la presencia digital de las empresas. Incluye el diseño de interfaces intuitivas, integración con sistemas empresariales y optimización del rendimiento. El objetivo es ofrecer soluciones móviles innovadoras, seguras y adaptadas a las necesidades de cada cliente."
+    },
+    {
+      "id": 7,
+      "name": "Cloud Hosting",
+      "price": 4250000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvuPDdz2tWnJrXHE-a6kOIUIdzfFJmJRx_lg&s",
+      "prop": true,
+      "description": "El servicio de Cloud Hosting ofrece alojamiento de sitios web, aplicaciones y sistemas empresariales en servidores en la nube de alto rendimiento. Garantiza disponibilidad continua, escalabilidad y seguridad, permitiendo ajustar los recursos según la demanda. Incluye monitoreo constante, copias de seguridad automáticas y soporte técnico especializado para asegurar una operación estable y eficiente en todo momento."
+    },
+    {
+      "id": 8,
+      "name": "Servicio IA",
+      "price": 10000000,
+      "image": "https://thedataprivacygroup.com/wp-content/uploads/2023/10/Untitled-design-30.png",
+      "prop": false,
+      "description": "El servicio de Inteligencia Artificial (IA) ofrece soluciones avanzadas basadas en análisis de datos, aprendizaje automático y automatización inteligente. Permite optimizar procesos, mejorar la toma de decisiones y aumentar la eficiencia operativa de las organizaciones. Incluye el desarrollo de modelos predictivos, asistentes virtuales, análisis de comportamiento y sistemas de recomendación, adaptados a las necesidades específicas de cada cliente."
+    }
+  ]
+}
